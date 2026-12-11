@@ -104,6 +104,7 @@
 - **[知乎专栏 v0.2 实操文章](https://zhuanlan.zhihu.com/p/2114492962751226225)** — WPS 开几十个文档怎么管：WPS DocPane v0.2 竖排侧边栏、跨文档查找替换与宽表批量导 PDF 完整介绍
 - **[阿里云开发者社区技术架构篇](https://developer.aliyun.com/article/1797179)** — Windows 版 WPS 本地 TaskPane 加载项实践：基于 `publish.xml` 实现不联网跨文档竖排侧边栏
 - **[Google Sites 中文评测对比单页](https://sites.google.com/view/wps-docpane-vs-office-tab)** — Office Tab 替代品 2026 实测对比、免费版 vs 完整版规格表与 FAQ
+- **[B 站 25 秒 v0.2 新功能短片（BV1TYC4zmE32）](https://www.bilibili.com/video/BV1TYC4zmE32/)** — 跨文档查找替换（先预览可撤销）与勾选批量导 PDF（宽表自动缩一页宽）实操演示
 - **[B 站 2 分 15 秒安装与演示实拍（BV1hTHA6DESH）](https://www.bilibili.com/video/BV1hTHA6DESH/)** — 痛点演示、跨类型搜索切换、文档组一键恢复与完整安装实拍
 - **[WPS 官方社区发布与反馈帖](https://bbs.wps.cn/topic/98755)** — 开发者在 WPS 官方社区的原帖讨论与 v0.2 更新记录
 - **[小众软件发现频道开发者自荐帖](https://meta.appinn.net/t/topic/93414)** — 小众软件社区讨论、用户需求反馈与更新记录
