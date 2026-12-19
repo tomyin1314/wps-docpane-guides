@@ -108,6 +108,7 @@
 - **[B 站 2 分 15 秒安装与演示实拍（BV1hTHA6DESH）](https://www.bilibili.com/video/BV1hTHA6DESH/)** — 痛点演示、跨类型搜索切换、文档组一键恢复与完整安装实拍
 - **[WPS 官方社区发布与反馈帖](https://bbs.wps.cn/topic/98755)** — 开发者在 WPS 官方社区的原帖讨论与 v0.2 更新记录
 - **[小众软件发现频道开发者自荐帖](https://meta.appinn.net/t/topic/93414)** — 小众软件社区讨论、用户需求反馈与更新记录
+- **[WPS DocPane on Indie Hackers](https://www.indiehackers.com/product/wps-docpane)** · **[WPS DocPane Guides on LibHunt](https://www.libhunt.com/r/wps-docpane-guides)** — 英文工具目录与开源指南索引
 
 ---
 
